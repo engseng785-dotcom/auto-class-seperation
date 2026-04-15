@@ -1,0 +1,28 @@
+{
+    "name": "autoclassseparation/system",
+    "description": "A comprehensive web-based system for automatically assigning students to class groups based on academic performance",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "phpoffice/phpspreadsheet": "^1.29",
+        "tecnickcom/tcpdf": "^6.6"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "AutoClassSeparation\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "setup": "php -r \"copy('.env.example', '.env');\""
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
